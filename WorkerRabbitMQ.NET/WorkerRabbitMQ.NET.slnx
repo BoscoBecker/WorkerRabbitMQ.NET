@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../WorkerRabbitMQ.NET.Consumer/WorkerRabbitMQ.NET.Consumer/WorkerRabbitMQ.NET.Consumer.csproj" />
+  <Project Path="../WorkerRabbitMQ.NET.Publisher/WorkerRabbitMQ.NET.Publisher/WorkerRabbitMQ.NET.Publisher.csproj" />
+</Solution>
